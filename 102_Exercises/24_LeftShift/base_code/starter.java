@@ -21,13 +21,13 @@ class starter {
 		printArray(tvChars);
 		System.out.println("---------------------------------------------");
 
-		/*
+
 		printArray(tvChars);
 		System.out.println("---------------------------------------------");
 		leftShift(tvChars, 5);
 		printArray(tvChars);
 		System.out.println("---------------------------------------------");
-		*/
+	
 	}
 
 	public static void printArray(String[] arr){
@@ -48,6 +48,9 @@ class starter {
 	}
 
 	public static void leftShift(String [] arr, int num){
+		for(int i = 0; i < num; i++){
+			leftShift(arr);
+		}
 
 	}
 }

@@ -1,6 +1,6 @@
 /*
- *	Author:  
- *  Date: 
+ *	Author:  Karen Avagyan
+ *  Date: 12/3
 */
 
 import pkg.*;
@@ -10,10 +10,16 @@ import java.util.Random;
 
 class starter {
 	public static void main(String args[]) {
-		// Your code goes below here
-		BaseClass test = new BaseClass();
+		Scanner sc = new Scanner(System.in);
 
+		System.out.println("Enter a word: ");
+		String a = sc.nextLine();
 
-		
+		System.out.println("Letter by letter: ");
+		for (int i = 0; i < a.length(); i++) {
+			System.out.print(i + " ");
+			System.out.println(a.substring(i, i + 1));
+		}
+
 	}
 }
